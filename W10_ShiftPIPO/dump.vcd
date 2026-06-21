@@ -1,0 +1,86 @@
+$date
+	Sun Jun 21 20:22:10 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module left_pipo $end
+$var wire 4 ! pr_out [3:0] $end
+$var reg 1 " clk $end
+$var reg 1 # load $end
+$var reg 4 $ pr_in [3:0] $end
+$var reg 1 % rst $end
+$scope module mod1 $end
+$var wire 1 " clk $end
+$var wire 1 # load $end
+$var wire 4 & pr_in [3:0] $end
+$var wire 4 ' pr_out [3:0] $end
+$var wire 1 % rst $end
+$var reg 4 ( temp [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 (
+b0 '
+b0 &
+0%
+b0 $
+0#
+0"
+b0 !
+$end
+#50
+1"
+#100
+0"
+b1010 $
+b1010 &
+1#
+1%
+#150
+b1010 !
+b1010 '
+b1010 (
+1"
+#200
+0"
+b1111 $
+b1111 &
+0#
+#250
+1"
+#300
+0"
+b1100 $
+b1100 &
+1#
+#350
+b1100 !
+b1100 '
+b1100 (
+1"
+#400
+0"
+b1 $
+b1 &
+0#
+#450
+1"
+#500
+0"
+#550
+1"
+#600
+0"
+#650
+1"
+#700
+0"

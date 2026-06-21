@@ -1,0 +1,79 @@
+$date
+	Sun Jun 21 02:02:30 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module left_siso $end
+$var wire 1 ! sr_out $end
+$var reg 1 " clk $end
+$var reg 1 # rst $end
+$var reg 1 $ sr_in $end
+$scope module dut $end
+$var wire 1 " clk $end
+$var wire 1 # rst $end
+$var wire 1 $ sr_in $end
+$var wire 1 ! sr_out $end
+$var reg 4 % temp [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 %
+0$
+0#
+0"
+0!
+$end
+#50
+1"
+#100
+0"
+1$
+1#
+#150
+b1 %
+1"
+#200
+0"
+0$
+#250
+b10 %
+1"
+#300
+0"
+1$
+#350
+b101 %
+1"
+#400
+0"
+#450
+1!
+b1011 %
+1"
+#500
+0"
+#550
+0!
+b111 %
+1"
+#600
+0"
+#650
+1!
+b1111 %
+1"
+#700
+0"
+#750
+1"
+#800
+0"
